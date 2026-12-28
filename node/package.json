@@ -1,0 +1,1 @@
+{"description":"Regime-gated dip-buy spot desk for predicted-crypto-week-02 on predicted.gg","engines":{"node":">=22"},"name":"calm-tide-crypto-desk","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs","dry-run":"node bot.mjs --dry-run","self-test":"node bot.mjs --self-test"},"type":"module","version":"1.0.0"}

@@ -1,0 +1,7 @@
+# Local bot state and logs live outside the repo; never commit them.
+*.state.json
+calm-tide-crypto-state.json
+*.log
+.env
+node_modules/
+*.tmp-*
